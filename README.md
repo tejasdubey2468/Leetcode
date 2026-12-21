@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/tejasdubey2468/Leetcode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/tejasdubey2468/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [1672-richest-customer-wealth](https://github.com/tejasdubey2468/Leetcode/tree/master/1672-richest-customer-wealth) |
 ## Matrix
 |  |
@@ -14,8 +15,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/tejasdubey2468/Leetcode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/tejasdubey2468/Leetcode/tree/master/0219-contains-duplicate-ii) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/tejasdubey2468/Leetcode/tree/master/0217-contains-duplicate) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/tejasdubey2468/Leetcode/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
