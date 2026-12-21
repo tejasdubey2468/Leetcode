@@ -1,18 +1,11 @@
 class Solution {
     public int missingNumber(int[] nums) {
         int n = nums.length;
-        for(int i =0; i<=n;i++){
-           Boolean found = false;
-           for(int j=0;j<n;j++){
-            if(nums[j]==i){
-                found = true ;
-                break;
-            }
-           }
-           if(!found){
-            return i;
-           }
+        int exp = n*(n+1)/2;
+        int sum=0;
+        for(int i =0;i<n;i++){
+            sum= sum+nums[i];
         }
-        return 0;
+        return exp-sum;
     } 
 }
