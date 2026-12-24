@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/tejasdubey2468/Leetcode/tree/master/0011-container-with-most-water) |
 | [0136-single-number](https://github.com/tejasdubey2468/Leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/tejasdubey2468/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tejasdubey2468/Leetcode/tree/master/0217-contains-duplicate) |
@@ -61,5 +62,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/tejasdubey2468/Leetcode/tree/master/0011-container-with-most-water) |
 | [0283-move-zeroes](https://github.com/tejasdubey2468/Leetcode/tree/master/0283-move-zeroes) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/tejasdubey2468/Leetcode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
