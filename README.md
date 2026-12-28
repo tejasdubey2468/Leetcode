@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/tejasdubey2468/Leetcode/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/tejasdubey2468/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/tejasdubey2468/Leetcode/tree/master/0485-max-consecutive-ones) |
+| [0881-boats-to-save-people](https://github.com/tejasdubey2468/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1672-richest-customer-wealth](https://github.com/tejasdubey2468/Leetcode/tree/master/1672-richest-customer-wealth) |
 ## Matrix
 |  |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/tejasdubey2468/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/tejasdubey2468/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/tejasdubey2468/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0881-boats-to-save-people](https://github.com/tejasdubey2468/Leetcode/tree/master/0881-boats-to-save-people) |
 ## Sliding Window
 |  |
 | ------- |
@@ -90,10 +92,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/tejasdubey2468/Leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/tejasdubey2468/Leetcode/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/tejasdubey2468/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0881-boats-to-save-people](https://github.com/tejasdubey2468/Leetcode/tree/master/0881-boats-to-save-people) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/tejasdubey2468/Leetcode/tree/master/0011-container-with-most-water) |
+| [0881-boats-to-save-people](https://github.com/tejasdubey2468/Leetcode/tree/master/0881-boats-to-save-people) |
 ## Quicksort
 |  |
 | ------- |
@@ -102,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/tejasdubey2468/Leetcode/tree/master/0075-sort-colors) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/tejasdubey2468/Leetcode/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
