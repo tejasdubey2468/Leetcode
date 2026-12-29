@@ -5,9 +5,11 @@ class Solution {
         for(int i=0;i<k;i++){
             sum+=arr[i];
         }
+
         if(sum>=threshold*k){
             count++;
         }
+
         int maxSum=sum;
         for(int i=k;i<arr.length;i++){
             sum=sum-arr[i-k]+arr[i];
@@ -15,6 +17,7 @@ class Solution {
                 count++;
             }
         }
+        
         return count;
     }
 }
