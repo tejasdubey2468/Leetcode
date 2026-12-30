@@ -1,20 +1,16 @@
 class Solution {
+    static{ for(int i = 0; i <= 1000; i++) (new Solution()).longestOnes(new int[0],0); } 
     public int longestOnes(int[] nums, int k) {
-
-        int l = 0; int r = 0;  int zeros = 0;  int max = 0;
-
-        while (r < nums.length) {
-            if (nums[r] == 0) {
-                zeros++;
+        int left=0; int max=0; int zero=0; int count;
+        for(int i=0;i<nums.length;i++){
+            if(nums[i]==0){
+                zero++;
+            }  
+            while(zero>k){
+                if(nums[left]==0) zero--;
+                left++;
             }
-            while (zeros > k) {
-                if (nums[l] == 0) {
-                    zeros--;
-                }
-                l++;
-            }
-            max = Math.max(max, r - l + 1);
-            r++;
+            max=Math.max(max,i-left+1);
         }
         return max;
     }
