@@ -1,5 +1,5 @@
 class Solution {
-    static{ for(int i = 0; i <= 1000; i++) (new Solution()).longestOnes(new int[0],0); } 
+    // static{ for(int i = 0; i <= 1000; i++) (new Solution()).longestOnes(new int[0],0); } 
     public int longestOnes(int[] nums, int k) {
         int left=0; int max=0; int zero=0; int count;
         for(int i=0;i<nums.length;i++){
