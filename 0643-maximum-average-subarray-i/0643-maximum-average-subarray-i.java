@@ -8,8 +8,7 @@ class Solution {
         double maxSum= sum;
         for(int right =k;right <nums.length;right ++){
             sum = sum+nums[right];
-            sum = sum -nums[left];
-            left++;
+            sum = sum -nums[right-k];
             maxSum = Math.max(maxSum, sum);
         }return maxSum/k;
 
