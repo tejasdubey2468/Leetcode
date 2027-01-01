@@ -19,5 +19,6 @@ class Solution {
                max=Math.max(max,sum);
            
         }return k-max;
+        //required= total - max
     }
 }
