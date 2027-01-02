@@ -8,13 +8,12 @@ class Solution {
             char ch = s.charAt(right);
             freq[ch-'A']++;
             maxfreq=Math.max(maxfreq,freq[ch-'A']);
-            int length = right -left+1;
-            if(length-maxfreq>k){
+            // int length = right -left+1;
+            while((right -left+1)-maxfreq>k){
                 freq[s.charAt(left)-'A']--;
                 left++;
             }
-            length=right -left+1;
-            maxlen=Math.max(length,maxlen);
+            maxlen=Math.max(right -left+1,maxlen);
         }
         return maxlen;
     }
