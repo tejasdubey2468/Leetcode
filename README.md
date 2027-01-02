@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/tejasdubey2468/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/tejasdubey2468/Leetcode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/tejasdubey2468/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/tejasdubey2468/Leetcode/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/tejasdubey2468/Leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2841-maximum-sum-of-almost-unique-subarray](https://github.com/tejasdubey2468/Leetcode/tree/master/2841-maximum-sum-of-almost-unique-subarray) |
 ## Matrix
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/tejasdubey2468/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/tejasdubey2468/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/tejasdubey2468/Leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/tejasdubey2468/Leetcode/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/tejasdubey2468/Leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2841-maximum-sum-of-almost-unique-subarray](https://github.com/tejasdubey2468/Leetcode/tree/master/2841-maximum-sum-of-almost-unique-subarray) |
 ## Sorting
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/tejasdubey2468/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/tejasdubey2468/Leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/tejasdubey2468/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/tejasdubey2468/Leetcode/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/tejasdubey2468/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/tejasdubey2468/Leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2841-maximum-sum-of-almost-unique-subarray](https://github.com/tejasdubey2468/Leetcode/tree/master/2841-maximum-sum-of-almost-unique-subarray) |
@@ -99,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/tejasdubey2468/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [1004-max-consecutive-ones-iii](https://github.com/tejasdubey2468/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/tejasdubey2468/Leetcode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/tejasdubey2468/Leetcode/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 ## Bit Manipulation
 |  |
 | ------- |
